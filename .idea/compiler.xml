@@ -8,6 +8,6 @@
         <outputRelativeToContentRoot value="true" />
         <module name="users-api" />
       </profile>
-    </annotationProcessing>
+    </annotationProcessing
   </component>
 </project>
